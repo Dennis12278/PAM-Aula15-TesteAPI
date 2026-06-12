@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TesteApi/TesteApi.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
